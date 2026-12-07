@@ -1,6 +1,6 @@
 {
   "name": "dsh-codearts-gateway-ui",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "CodeArts 网关的管理界面：账号池（余额/临期/签到）与 API Key 的增删改、限额、模型白名单",
   "displayName": "CodeArts",
